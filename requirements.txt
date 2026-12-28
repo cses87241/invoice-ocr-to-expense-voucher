@@ -1,5 +1,5 @@
-streamlit
-easyocr
-pillow
-pandas
-numpy
+streamlit==1.40.1
+easyocr==1.7.2
+pillow==10.4.0
+pandas==2.2.3
+numpy==1.26.4
